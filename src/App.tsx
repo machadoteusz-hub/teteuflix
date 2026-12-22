@@ -9,7 +9,8 @@ import {
   formatUpdatedAt,
   isEstreia,
 } from './lib/catalog';
-import type { ChosenSession, Movie } from './types';
+import { loadMarks, setMark } from './lib/marks';
+import type { ChosenSession, Mark, Marks, Movie } from './types';
 
 // O mapa da sala + Three.js só carregam quando uma sessão é escolhida.
 const SalaSection = lazy(() => import('./components/SalaSection'));
@@ -20,6 +21,8 @@ export default function App() {
   const [genre, setGenre] = useState('');
   const [selected, setSelected] = useState<Movie | null>(null);
   const [chosen, setChosen] = useState<ChosenSession | null>(null);
+  const [marks, setMarks] = useState<Marks>(() => loadMarks());
+  const [view, setView] = useState<'inicio' | 'lista' | 'assisti'>('inicio');
 
   const genres = useMemo(() => allGenres(catalog.movies), []);
   const visible = useMemo(
@@ -27,6 +30,12 @@ export default function App() {
     [query, cinema, genre],
   );
 
+  const handleMark = (slug: string, mark: Mark | null) => {
+    setMarks((current) => setMark(current, slug, mark));
+  };
+
+  const minhaLista = visible.filter((movie) => marks[movie.slug]?.kind === 'quero');
+  const jaAssisti = visible.filter((movie) => marks[movie.slug]?.kind === 'assisti');
   const estreias = visible.filter(isEstreia);
   const emCartaz = visible.filter(
     (movie) => movie.status === 'cartaz' && !isEstreia(movie),
@@ -49,6 +58,29 @@ export default function App() {
           TETEU<span>FLIX</span>
         </div>
         <p className="topbar__tag">Cinemark Aracaju · Shopping Jardins + RioMar</p>
+        <nav className="topbar__nav">
+          <button
+            type="button"
+            className={`nav-btn ${view === 'inicio' ? 'nav-btn--active' : ''}`}
+            onClick={() => setView('inicio')}
+          >
+            Início
+          </button>
+          <button
+            type="button"
+            className={`nav-btn ${view === 'lista' ? 'nav-btn--active' : ''}`}
+            onClick={() => setView('lista')}
+          >
+            ♥ Minha lista
+          </button>
+          <button
+            type="button"
+            className={`nav-btn ${view === 'assisti' ? 'nav-btn--active' : ''}`}
+            onClick={() => setView('assisti')}
+          >
+            ✓ Já assisti
+          </button>
+        </nav>
       </header>
 
       <main>
@@ -126,15 +158,32 @@ export default function App() {
           sessões
         </p>
 
-        {visible.length === 0 ? (
+        {view === 'lista' ? (
+          minhaLista.length > 0 ? (
+            <MovieRow title="♥ Minha lista" movies={minhaLista} marks={marks} onOpen={setSelected} />
+          ) : (
+            <p className="empty">
+              Sua lista está vazia. Abra um filme e toque em “Quero assistir”.
+            </p>
+          )
+        ) : view === 'assisti' ? (
+          jaAssisti.length > 0 ? (
+            <MovieRow title="✓ Já assisti" movies={jaAssisti} marks={marks} onOpen={setSelected} />
+          ) : (
+            <p className="empty">
+              Nenhum filme marcado ainda. Abra um filme, toque em “Já assisti”
+              e deixe sua nota.
+            </p>
+          )
+        ) : visible.length === 0 ? (
           <p className="empty">
             Nenhum filme encontrado com esses filtros. Tente outra busca.
           </p>
         ) : (
           <>
-            <MovieRow title="Estreias da semana" movies={estreias} onOpen={setSelected} />
-            <MovieRow title="Em cartaz" movies={emCartaz} onOpen={setSelected} />
-            <MovieRow title="Em breve" movies={emBreve} onOpen={setSelected} />
+            <MovieRow title="Estreias da semana" movies={estreias} marks={marks} onOpen={setSelected} />
+            <MovieRow title="Em cartaz" movies={emCartaz} marks={marks} onOpen={setSelected} />
+            <MovieRow title="Em breve" movies={emBreve} marks={marks} onOpen={setSelected} />
           </>
         )}
 
@@ -158,6 +207,8 @@ export default function App() {
         <MovieDetail
           movie={selected}
           onClose={() => setSelected(null)}
+          mark={marks[selected.slug]}
+          onMark={handleMark}
           onChooseSession={(session) => {
             setChosen(session);
             setSelected(null);
