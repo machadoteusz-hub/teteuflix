@@ -106,7 +106,9 @@ teteuflix/
 ## 🎬 Atualizando o catálogo
 
 O catálogo é um seed em `src/data/catalog.json` com a data da última
-atualização registrada no próprio arquivo (`updatedAt`). Para atualizar:
+atualização registrada no próprio arquivo (`updatedAt`). O seed atual foi
+coletado da programação pública dos dois shoppings em **17/12/2026** e traz
+**8 filmes e 182 sessões**. Para atualizar:
 
 1. Consulte a programação pública dos Cinemark Shopping Jardins e RioMar
    Aracaju (a grade vira às quintas-feiras).
@@ -115,6 +117,16 @@ atualização registrada no próprio arquivo (`updatedAt`). Para atualizar:
 
 Nunca invente filmes ou horários: só entra no catálogo o que constar na
 programação pública dos cinemas.
+
+## 🌿 Branches
+
+O projeto foi construído em branches empilhadas, cada uma compilando:
+
+1. `main` — scaffold, README e shell da home
+2. `feature/catalogo-cinemark` — seed do catálogo, fileiras, detalhe do
+   filme, sessões, busca e filtros
+3. `feature/mapa-poltrona-3d` — mapa da sala e poltrona 3D 360°
+4. `feature/minha-lista` — Minha lista, Já assisti com nota e comentário
 
 ## 🗺️ Roadmap
 

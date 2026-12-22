@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
-import type { ChosenSession, Movie, Session } from '../types';
+import type { ChosenSession, Mark, Movie, Session } from '../types';
 
 interface Props {
   movie: Movie;
   onClose: () => void;
   onChooseSession?: (chosen: ChosenSession) => void;
+  mark?: Mark;
+  onMark?: (slug: string, mark: Mark | null) => void;
 }
 
 function groupSessions(sessions: Session[]) {
@@ -19,7 +21,7 @@ function groupSessions(sessions: Session[]) {
   return byCinema;
 }
 
-export default function MovieDetail({ movie, onClose, onChooseSession }: Props) {
+export default function MovieDetail({ movie, onClose, onChooseSession, mark, onMark }: Props) {
   const [showTrailer, setShowTrailer] = useState(false);
   const grouped = groupSessions(movie.sessions);
 
@@ -110,6 +112,70 @@ export default function MovieDetail({ movie, onClose, onChooseSession }: Props) 
               </button>
             ) : null}
           </div>
+
+          {onMark ? (
+            <section className="mark-box">
+              <h3>Minha marca</h3>
+              <div className="modal__actions" style={{ marginTop: 0 }}>
+                <button
+                  type="button"
+                  className={`btn btn--small ${mark?.kind === 'quero' ? 'btn--on' : 'btn--ghost'}`}
+                  onClick={() =>
+                    onMark(
+                      movie.slug,
+                      mark?.kind === 'quero'
+                        ? null
+                        : { kind: 'quero', updatedAt: '' },
+                    )
+                  }
+                >
+                  ♥ Quero assistir
+                </button>
+                <button
+                  type="button"
+                  className={`btn btn--small ${mark?.kind === 'assisti' ? 'btn--on' : 'btn--ghost'}`}
+                  onClick={() =>
+                    onMark(
+                      movie.slug,
+                      mark?.kind === 'assisti'
+                        ? null
+                        : { kind: 'assisti', rating: mark?.rating, comment: mark?.comment, updatedAt: '' },
+                    )
+                  }
+                >
+                  ✓ Já assisti
+                </button>
+              </div>
+              {mark?.kind === 'assisti' ? (
+                <>
+                  <div className="stars" role="radiogroup" aria-label="Sua nota">
+                    {[1, 2, 3, 4, 5].map((value) => (
+                      <button
+                        type="button"
+                        key={value}
+                        role="radio"
+                        aria-checked={mark.rating === value}
+                        aria-label={`${value} estrela${value > 1 ? 's' : ''}`}
+                        className={`star ${(mark.rating ?? 0) >= value ? 'star--on' : ''}`}
+                        onClick={() =>
+                          onMark(movie.slug, { ...mark, rating: value })
+                        }
+                      >
+                        ★
+                      </button>
+                    ))}
+                  </div>
+                  <textarea
+                    placeholder="O que você achou do filme? (fica salvo no seu navegador)"
+                    value={mark.comment ?? ''}
+                    onChange={(event) =>
+                      onMark(movie.slug, { ...mark, comment: event.target.value })
+                    }
+                  />
+                </>
+              ) : null}
+            </section>
+          ) : null}
 
           <section className="sessions">
             <h3>Sessões</h3>
