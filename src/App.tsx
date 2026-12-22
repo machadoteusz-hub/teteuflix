@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import MovieDetail from './components/MovieDetail';
 import MovieRow from './components/MovieRow';
 import {
@@ -9,13 +9,17 @@ import {
   formatUpdatedAt,
   isEstreia,
 } from './lib/catalog';
-import type { Movie } from './types';
+import type { ChosenSession, Movie } from './types';
+
+// O mapa da sala + Three.js só carregam quando uma sessão é escolhida.
+const SalaSection = lazy(() => import('./components/SalaSection'));
 
 export default function App() {
   const [query, setQuery] = useState('');
   const [cinema, setCinema] = useState('');
   const [genre, setGenre] = useState('');
   const [selected, setSelected] = useState<Movie | null>(null);
+  const [chosen, setChosen] = useState<ChosenSession | null>(null);
 
   const genres = useMemo(() => allGenres(catalog.movies), []);
   const visible = useMemo(
@@ -28,6 +32,12 @@ export default function App() {
     (movie) => movie.status === 'cartaz' && !isEstreia(movie),
   );
   const emBreve = visible.filter((movie) => movie.status === 'breve');
+  useEffect(() => {
+    if (chosen) {
+      document.getElementById('sala')?.scrollIntoView({ behavior: 'smooth' });
+    }
+  }, [chosen]);
+
   const featured =
     catalog.movies.find((movie) => movie.slug === 'vingadores-doutor-destino') ??
     catalog.movies[0];
@@ -127,6 +137,12 @@ export default function App() {
             <MovieRow title="Em breve" movies={emBreve} onOpen={setSelected} />
           </>
         )}
+
+        {chosen ? (
+          <Suspense fallback={<p className="empty">Carregando a sala em 3D…</p>}>
+            <SalaSection chosen={chosen} onClose={() => setChosen(null)} />
+          </Suspense>
+        ) : null}
       </main>
 
       <footer className="footer">
@@ -139,7 +155,14 @@ export default function App() {
       </footer>
 
       {selected ? (
-        <MovieDetail movie={selected} onClose={() => setSelected(null)} />
+        <MovieDetail
+          movie={selected}
+          onClose={() => setSelected(null)}
+          onChooseSession={(session) => {
+            setChosen(session);
+            setSelected(null);
+          }}
+        />
       ) : null}
     </div>
   );
