@@ -1,0 +1,1606 @@
+{
+  "updatedAt": "2026-12-17T13:25:13.320Z",
+  "source": "Programação pública dos Cinemark Shopping Jardins e RioMar Aracaju, coletada em 17/12/2026. Confira horários na página oficial antes de ir ao cinema.",
+  "movies": [
+    {
+      "slug": "vingadores-doutor-destino",
+      "title": "Vingadores: Doutor Destino",
+      "status": "cartaz",
+      "synopsis": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+      "duration": "165 min",
+      "rating": "14",
+      "genres": "Ação, Aventura",
+      "director": "Anthony Russo, Joe Russo",
+      "castMembers": "Robert Downey Jr., Chris Hemsworth, Pedro Pascal, Vanessa Kirby",
+      "estreiaDate": "2026-12-16",
+      "trailerId": "8_AwoaRi16A",
+      "ticketUrl": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/vingadores-doutor-destino",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 3",
+          "tags": "DUB 3D",
+          "times": "16:00, 19:30, 23:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 4",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 4",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "11:00, 14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 6",
+          "tags": "3D VIP",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 7",
+          "tags": "3D VIP",
+          "times": "12:00, 15:30, 19:00, 22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "15:50, 19:20"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "DUB 3D",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 7",
+          "tags": "DUB 3D",
+          "times": "12:40, 16:10, 19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 4",
+          "tags": "DUB",
+          "times": "12:00, 15:30, 19:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 5",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 6",
+          "tags": "DUB 3D",
+          "times": "14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 8",
+          "tags": "DUB 3D",
+          "times": "11:30, 15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "17:40, 21:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 3",
+          "tags": "DUB 3D",
+          "times": "16:00, 19:30, 23:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 4",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 4",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "11:00, 14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 6",
+          "tags": "3D VIP",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 7",
+          "tags": "3D VIP",
+          "times": "12:00, 15:30, 19:00, 22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "15:50, 19:20"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "DUB 3D",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 7",
+          "tags": "DUB 3D",
+          "times": "12:40, 16:10, 19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 4",
+          "tags": "DUB",
+          "times": "12:00, 15:30, 19:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 5",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 6",
+          "tags": "DUB 3D",
+          "times": "14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 8",
+          "tags": "DUB 3D",
+          "times": "11:30, 15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "17:40, 21:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 3",
+          "tags": "DUB 3D",
+          "times": "16:00, 19:30, 23:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 4",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 4",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "11:00, 14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 6",
+          "tags": "3D VIP",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 7",
+          "tags": "3D VIP",
+          "times": "12:00, 15:30, 19:00, 22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "15:50, 19:20"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "DUB 3D",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 7",
+          "tags": "DUB 3D",
+          "times": "12:40, 16:10, 19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 4",
+          "tags": "DUB",
+          "times": "12:00, 15:30, 19:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 5",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 6",
+          "tags": "DUB 3D",
+          "times": "14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 8",
+          "tags": "DUB 3D",
+          "times": "11:30, 15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "17:40, 21:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 3",
+          "tags": "DUB 3D",
+          "times": "16:00, 19:30, 23:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 4",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 4",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "11:00, 14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 6",
+          "tags": "3D VIP",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 7",
+          "tags": "3D VIP",
+          "times": "12:00, 15:30, 19:00, 22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "15:50, 19:20"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "DUB 3D",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 7",
+          "tags": "DUB 3D",
+          "times": "12:40, 16:10, 19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 4",
+          "tags": "DUB",
+          "times": "12:00, 15:30, 19:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 5",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 6",
+          "tags": "DUB 3D",
+          "times": "14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 8",
+          "tags": "DUB 3D",
+          "times": "11:30, 15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "17:40, 21:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 3",
+          "tags": "DUB 3D",
+          "times": "16:00, 19:30, 23:00"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 4",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 4",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "11:00, 14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 6",
+          "tags": "3D VIP",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 7",
+          "tags": "3D VIP",
+          "times": "12:00, 15:30, 19:00, 22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "15:50, 19:20"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 2",
+          "tags": "DUB 3D",
+          "times": "16:30, 20:00, 23:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 7",
+          "tags": "DUB 3D",
+          "times": "12:40, 16:10, 19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 4",
+          "tags": "DUB",
+          "times": "12:00, 15:30, 19:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "22:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 5",
+          "tags": "INF 3D",
+          "times": "10:15, 13:45, 20:45"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 5",
+          "tags": "DUB INF",
+          "times": "17:15"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 6",
+          "tags": "DUB 3D",
+          "times": "14:30, 18:00, 21:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 8",
+          "tags": "DUB 3D",
+          "times": "11:30, 15:00, 18:30, 22:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "17:40, 21:10"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/8_AwoaRi16A/hqdefault.jpg"
+    },
+    {
+      "slug": "duna-parte-3",
+      "title": "Duna - Parte 3",
+      "status": "cartaz",
+      "synopsis": "Duna: Parte Três adapta o terceiro livro da série escrita por Frank Herbert, \"Duna: Messias\" e se passa 12 anos depois dos acontecimentos da Parte 2, durante o império governado por Paul Atreides (Timothée Chalamet). Apaixonado por Chani (Zendaya) e casado com a Princesa Irulan (Florence Pugh), ele assume totalmente o papel de Lisan al-Gaib, o líder messiânico dos Fremen. Ainda atormentado por visões apocalípticas, Paul enfrenta as consequências de suas escolhas enquanto as diferentes ordens religiosas e políticas da galáxia travam uma Guerra Santa em seu nome.",
+      "duration": "167 min",
+      "rating": "14",
+      "genres": "Ação, Aventura, Ficção Científica",
+      "director": "Denis Villeneuve",
+      "castMembers": "Zendaya, Timothée Chalamet, Jason Momoa, Robert Pattinson, Rebecca Ferguson, Florence Pugh, Anya Taylor-Joy, Javier Bardem",
+      "estreiaDate": "2026-12-17",
+      "trailerId": "CBooJPJpFHE",
+      "ticketUrl": "https://www.ingresso.com/filme/duna-parte-3?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/duna-parte-3",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 1",
+          "tags": "LEG",
+          "times": "13:00, 16:40, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "11:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "12:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 6",
+          "tags": "LEG VIP",
+          "times": "12:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "12:20, 22:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "13:00, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "16:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 6",
+          "tags": "DUB",
+          "times": "11:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "10:30, 14:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 1",
+          "tags": "LEG",
+          "times": "13:00, 16:40, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "11:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "12:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 6",
+          "tags": "LEG VIP",
+          "times": "12:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "12:20, 22:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "13:00, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "16:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 6",
+          "tags": "DUB",
+          "times": "11:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "10:30, 14:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 1",
+          "tags": "LEG",
+          "times": "13:00, 16:40, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "11:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "12:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 6",
+          "tags": "LEG VIP",
+          "times": "12:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "12:20, 22:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "13:00, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "16:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 6",
+          "tags": "DUB",
+          "times": "11:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "10:30, 14:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 1",
+          "tags": "LEG",
+          "times": "13:00, 16:40, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "11:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "12:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 6",
+          "tags": "LEG VIP",
+          "times": "12:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "12:20, 22:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "13:00, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "16:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 6",
+          "tags": "DUB",
+          "times": "11:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "10:30, 14:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 1",
+          "tags": "LEG",
+          "times": "13:00, 16:40, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 2",
+          "tags": "LEG",
+          "times": "11:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "12:20"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 6",
+          "tags": "LEG VIP",
+          "times": "12:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "12:20, 22:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "13:00, 20:20, 23:50"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 3",
+          "tags": "LEG",
+          "times": "16:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 6",
+          "tags": "DUB",
+          "times": "11:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 9",
+          "tags": "DUB",
+          "times": "10:30, 14:10"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/CBooJPJpFHE/hqdefault.jpg"
+    },
+    {
+      "slug": "enfeiticadas-bem-vindos-a-hexe",
+      "title": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "status": "cartaz",
+      "synopsis": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser, na verdade, poderes mágicos.",
+      "duration": "103 min",
+      "rating": "10",
+      "genres": "Animação",
+      "director": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "castMembers": "",
+      "estreiaDate": null,
+      "trailerId": "p-oOE-EyFIM",
+      "ticketUrl": "https://www.ingresso.com/filme/enfeiticadas-bem-vindos-a-hexe?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/enfeiticadas-bem-vindos-a-hexe",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "10:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "10:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "10:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "10:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "10:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "10:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "10:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "10:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 1",
+          "tags": "DUB",
+          "times": "10:30"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "10:40"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/p-oOE-EyFIM/hqdefault.jpg"
+    },
+    {
+      "slug": "jogos-vorazes-amanhecer-na-colheita",
+      "title": "Jogos Vorazes: Amanhecer Na Colheita",
+      "status": "cartaz",
+      "synopsis": "\"Jogos Vorazes: Amanhecer Na Colheita\" revisitará o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+      "duration": "159 min",
+      "rating": "16",
+      "genres": "Ação, Aventura",
+      "director": "Francis Lawrence",
+      "castMembers": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Elle Fanning, Maya Hawke, Kieran Culkin, Glenn Close",
+      "estreiaDate": "2026-12-02",
+      "trailerId": "b4yrPntIWjQ",
+      "ticketUrl": "https://www.ingresso.com/filme/jogos-vorazes-amanhecer-na-colheita?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/jogos-vorazes-amanhecer-na-colheita",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "13:10"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 7",
+          "tags": "DUB",
+          "times": "23:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "13:10"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 7",
+          "tags": "DUB",
+          "times": "23:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "13:10"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 7",
+          "tags": "DUB",
+          "times": "23:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "13:10"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 7",
+          "tags": "DUB",
+          "times": "23:10"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 4",
+          "tags": "LEG",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 2",
+          "tags": "DUB",
+          "times": "13:10"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 7",
+          "tags": "DUB",
+          "times": "23:10"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/b4yrPntIWjQ/hqdefault.jpg"
+    },
+    {
+      "slug": "shrek-25-aniversario",
+      "title": "Shrek (25º Aniversário)",
+      "status": "cartaz",
+      "synopsis": "Em um pântano distante vive Shrek (Mike Myers), um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada, como três ratos cegos, um grande e malvado lobo e ainda três porcos que não têm um lugar onde morar. Todos eles foram expulsos de seus lares pelo maligno Lorde Farquaad (John Lithgow). Determinado a recuperar a tranquilidade de antes, Shrek resolve encontrar Farquaad e com ele faz um acordo: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro (Eddie Murphy) resgatarem uma bela princesa (Cameron Diaz), que é prisioneira de um dragão. Porém, quando Shrek e o Burro enfim conseguem resgatar a princesa logo eles descobrem que seus problemas estão apenas começando.",
+      "duration": "90 min",
+      "rating": "10",
+      "genres": "Animação, Infantil / Aventura",
+      "director": "Andrew Adamson, Vicky Jenson",
+      "castMembers": "",
+      "estreiaDate": "2026-12-10",
+      "trailerId": "QLfSGIAlZ-k",
+      "ticketUrl": "https://www.ingresso.com/filme/shrek-25-aniversario?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/shrek-25-aniversario",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 6",
+          "tags": "DUB VIP",
+          "times": "10:25"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "10:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 6",
+          "tags": "DUB VIP",
+          "times": "10:25"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "10:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 6",
+          "tags": "DUB VIP",
+          "times": "10:25"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "10:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 6",
+          "tags": "DUB VIP",
+          "times": "10:25"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "10:50"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 6",
+          "tags": "DUB VIP",
+          "times": "10:25"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 3",
+          "tags": "DUB",
+          "times": "10:50"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/QLfSGIAlZ-k/hqdefault.jpg"
+    },
+    {
+      "slug": "noite-ainda-mais-infeliz",
+      "title": "Noite Ainda Mais Infeliz",
+      "status": "cartaz",
+      "synopsis": "Encalhado em um shopping em ruínas em Nova Jersey e isolado do Pólo Norte, o Papai Noel está preso fazendo justiça violenta a um implacável Senhor do Crime e seus capangas que invadem o shopping da cidade.",
+      "duration": "110 min",
+      "rating": "16",
+      "genres": "Ação, Comédia",
+      "director": "Tommy Wirkola",
+      "castMembers": "David Harbour, Kristen Bell, Maggie Nicole Robertson",
+      "estreiaDate": "2026-12-02",
+      "trailerId": "S8Fhw8gHGl8",
+      "ticketUrl": "https://www.ingresso.com/filme/noite-ainda-mais-infeliz?city=aracaju",
+      "sourceUrl": "https://www.shoppingjardins.com.br/cinema/noite-ainda-mais-infeliz",
+      "sessions": [
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "17/12",
+          "weekday": "QUI",
+          "sala": "Sala 5",
+          "tags": "DUB",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "18/12",
+          "weekday": "SEX",
+          "sala": "Sala 5",
+          "tags": "DUB",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "19/12",
+          "weekday": "SAB",
+          "sala": "Sala 5",
+          "tags": "DUB",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/12",
+          "weekday": "DOM",
+          "sala": "Sala 5",
+          "tags": "DUB",
+          "times": "23:55"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/12",
+          "weekday": "SEG",
+          "sala": "Sala 5",
+          "tags": "DUB",
+          "times": "23:55"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/S8Fhw8gHGl8/hqdefault.jpg"
+    },
+    {
+      "slug": "bts-world-tour-arirang-in-jakarta-live-viewing",
+      "title": "BTS World Tour 'Arirang' In Jakarta: Live Viewing",
+      "status": "breve",
+      "synopsis": "Encerre o ano com chave de ouro: BTS AO VIVO nos cinemas. A jornada que quebrou recordes continua: a histórica turnê do BTS pela Ásia chega às telonas. Acompanhe o BTS no grande show de encerramento do ano em Jacarta, em dezembro, e curta as apresentações de tirar o fôlego e a energia eletrizante da turnê em estádios do grupo. Não perca a chance de vivenciar a BTS WORLD TOUR 'ARIRANG' em toda a sua glória nos cinemas do mundo todo.",
+      "duration": "195 min",
+      "rating": "A12",
+      "genres": "Show Musical",
+      "director": "Jungjae Ha",
+      "castMembers": "",
+      "estreiaDate": null,
+      "trailerId": null,
+      "ticketUrl": "https://www.ingresso.com/filme/bts-world-tour-arirang-in-jakarta-live-viewing?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/bts-world-tour-arirang-in-jakarta-live-viewing",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "29/12",
+          "weekday": "TER",
+          "sala": "Sala 5",
+          "tags": "NAC",
+          "times": "14:00"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "29/12",
+          "weekday": "TER",
+          "sala": "Sala 3",
+          "tags": "NAC",
+          "times": "14:00"
+        }
+      ],
+      "posterUrl": null
+    },
+    {
+      "slug": "nosso-lar-3-vida-eterna",
+      "title": "Nosso Lar 3 - Vida Eterna",
+      "status": "breve",
+      "synopsis": "A líder de uma casa espiritual nas zonas umbralinas enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar sua alma gêmea perdida nas trevas.",
+      "duration": "94 min",
+      "rating": "Verifique a Classificação",
+      "genres": "Drama",
+      "director": "Wagner de Assis",
+      "castMembers": "Carol Castro, Fábio Assunção, Othon Bastos",
+      "estreiaDate": null,
+      "trailerId": "N9xOy7Lyha8",
+      "ticketUrl": "https://www.ingresso.com/filme/nosso-lar-3-vida-eterna?city=aracaju",
+      "sourceUrl": "https://riomararacaju.com.br/cinema/nosso-lar-3-vida-eterna",
+      "sessions": [
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "20/01",
+          "weekday": "QUA",
+          "sala": "Sala 2",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "20/01",
+          "weekday": "QUA",
+          "sala": "Sala 1",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "21/01",
+          "weekday": "QUI",
+          "sala": "Sala 2",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "21/01",
+          "weekday": "QUI",
+          "sala": "Sala 1",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "22/01",
+          "weekday": "SEX",
+          "sala": "Sala 2",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "22/01",
+          "weekday": "SEX",
+          "sala": "Sala 1",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "23/01",
+          "weekday": "SAB",
+          "sala": "Sala 2",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "23/01",
+          "weekday": "SAB",
+          "sala": "Sala 1",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark RioMar Aracaju",
+          "dateLabel": "24/01",
+          "weekday": "DOM",
+          "sala": "Sala 2",
+          "tags": "NAC",
+          "times": "19:40"
+        },
+        {
+          "cinema": "Cinemark Shopping Jardins",
+          "dateLabel": "24/01",
+          "weekday": "DOM",
+          "sala": "Sala 1",
+          "tags": "NAC",
+          "times": "19:40"
+        }
+      ],
+      "posterUrl": "https://img.youtube.com/vi/N9xOy7Lyha8/hqdefault.jpg"
+    }
+  ]
+}

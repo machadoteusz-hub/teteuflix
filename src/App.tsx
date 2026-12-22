@@ -1,4 +1,37 @@
+import { useMemo, useState } from 'react';
+import MovieDetail from './components/MovieDetail';
+import MovieRow from './components/MovieRow';
+import {
+  CINEMAS,
+  allGenres,
+  catalog,
+  filterMovies,
+  formatUpdatedAt,
+  isEstreia,
+} from './lib/catalog';
+import type { Movie } from './types';
+
 export default function App() {
+  const [query, setQuery] = useState('');
+  const [cinema, setCinema] = useState('');
+  const [genre, setGenre] = useState('');
+  const [selected, setSelected] = useState<Movie | null>(null);
+
+  const genres = useMemo(() => allGenres(catalog.movies), []);
+  const visible = useMemo(
+    () => filterMovies(catalog.movies, { query, cinema, genre }),
+    [query, cinema, genre],
+  );
+
+  const estreias = visible.filter(isEstreia);
+  const emCartaz = visible.filter(
+    (movie) => movie.status === 'cartaz' && !isEstreia(movie),
+  );
+  const emBreve = visible.filter((movie) => movie.status === 'breve');
+  const featured =
+    catalog.movies.find((movie) => movie.slug === 'vingadores-doutor-destino') ??
+    catalog.movies[0];
+
   return (
     <div className="app">
       <header className="topbar">
@@ -9,14 +42,91 @@ export default function App() {
       </header>
 
       <main>
-        <section className="hero hero--empty">
-          <p className="hero__kicker">Sua Netflix pessoal do cinema</p>
-          <h1>Os filmes em cartaz, do seu jeito.</h1>
-          <p className="hero__synopsis">
-            Catálogo dos Cinemark de Aracaju com sessões, mapa da sala e a
-            poltrona em 3D 360° antes de você sair de casa.
+        <section className="hero">
+          {featured.posterUrl ? (
+            <img className="hero__img" src={featured.posterUrl} alt="" />
+          ) : null}
+          <p className="hero__kicker">Estreia da semana</p>
+          <h1>{featured.title}</h1>
+          <p className="hero__meta">
+            {featured.genres} · {featured.duration} · Classificação{' '}
+            {featured.rating}
           </p>
+          <p className="hero__synopsis">{featured.synopsis}</p>
+          <div className="hero__actions">
+            <button
+              type="button"
+              className="btn btn--primary"
+              onClick={() => setSelected(featured)}
+            >
+              ▶ Ver sessões
+            </button>
+            <a
+              className="btn btn--ghost"
+              href={featured.ticketUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              🎟️ Comprar ingresso
+            </a>
+          </div>
         </section>
+
+        <div className="toolbar">
+          <label className="search">
+            <span aria-hidden="true">🔎</span>
+            <input
+              type="search"
+              placeholder="Buscar filme…"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+            />
+          </label>
+          <select
+            className="select"
+            value={cinema}
+            onChange={(event) => setCinema(event.target.value)}
+            aria-label="Filtrar por cinema"
+          >
+            <option value="">Todos os cinemas</option>
+            {CINEMAS.map((name) => (
+              <option key={name} value={name}>
+                {name}
+              </option>
+            ))}
+          </select>
+          <select
+            className="select"
+            value={genre}
+            onChange={(event) => setGenre(event.target.value)}
+            aria-label="Filtrar por gênero"
+          >
+            <option value="">Todos os gêneros</option>
+            {genres.map((name) => (
+              <option key={name} value={name}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </div>
+        <p className="updated-at">
+          Catálogo atualizado em {formatUpdatedAt(catalog.updatedAt)} ·{' '}
+          {catalog.movies.length} filmes ·{' '}
+          {catalog.movies.reduce((sum, movie) => sum + movie.sessions.length, 0)}{' '}
+          sessões
+        </p>
+
+        {visible.length === 0 ? (
+          <p className="empty">
+            Nenhum filme encontrado com esses filtros. Tente outra busca.
+          </p>
+        ) : (
+          <>
+            <MovieRow title="Estreias da semana" movies={estreias} onOpen={setSelected} />
+            <MovieRow title="Em cartaz" movies={emCartaz} onOpen={setSelected} />
+            <MovieRow title="Em breve" movies={emBreve} onOpen={setSelected} />
+          </>
+        )}
       </main>
 
       <footer className="footer">
@@ -27,6 +137,10 @@ export default function App() {
           página oficial de compra do ingresso.
         </p>
       </footer>
+
+      {selected ? (
+        <MovieDetail movie={selected} onClose={() => setSelected(null)} />
+      ) : null}
     </div>
   );
 }
